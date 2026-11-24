@@ -35,3 +35,8 @@ Lab project for TTTC3213. KedaiBuku.my is a fictional Malaysian online bookstore
 - **Collect once (or rarely):** the book catalogue from `books.toscrape.com` — it is a static catalogue that changes infrequently.
 - **Collect every day:** the GBP→MYR exchange rate from the BNM API — rates change daily.
 - **Collect every day (growing continuously):** customers, orders, and reviews — these are transactional records that keep arriving as the shop operates.
+
+## Lab 6 answers
+
+### Step 7 question 3: why is ranking revenue per customer by state and age group misleading?
+The query sorts groups by revenue per customer (total revenue divided by distinct customers). The top rows usually come from groups with only two or three customers, so the average is driven by one or two large orders and has high variance. A tiny sample can produce an extreme per-customer average by chance, so the ranking does not show which segment is genuinely most valuable. Before ranking, a group should have a minimum number of customers, and total revenue should be read alongside the per-customer average rather than replacing it.
